@@ -1,0 +1,22 @@
+/* everything is going to be my school's colors (purple and gold) */
+
+
+/* navbar color */
+.navbar {
+    background-color: #4b2e83;
+}
+
+/* background */
+body {
+    background-color: #f5f5f5;
+}
+
+/* titles */
+h1 {
+    color: #4b2e83;
+}
+
+/* card shadow when hover */
+.card:hover {
+    box-shadow: 0 0 10px #aaa;
+}
