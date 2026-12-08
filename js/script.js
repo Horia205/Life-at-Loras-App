@@ -71,3 +71,50 @@ function getSky(code) {
     return "not sure";
   }
 }
+
+
+
+
+
+// holidays list (only events page has it)
+let holidayList = document.getElementById("holidays");
+
+
+
+if (holidayList) {
+   getHolidays();
+}
+
+
+
+// get the next US holidays from the nager.date api (free, no key needed)
+function getHolidays() {
+
+  let url = "https://date.nager.at/api/v3/NextPublicHolidays/US";
+
+  fetch(url)
+     .then(res => {
+          if (!res.ok) {
+             throw new Error("api error " + res.status);
+          }
+          return res.json();
+        })
+     .then(data => {
+          // clear the loading message
+          holidayList.innerHTML = "";
+
+          // only show the first 5 holidays
+          for (let i = 0; i < data.length && i < 5; i++) {
+             let li = document.createElement("li");
+             li.className = "list-group-item";
+             // T00:00:00 so the date doesnt show up one day early
+             let day = new Date(data[i].date + "T00:00:00");
+             li.textContent = data[i].name + " - " + day.toDateString();
+             holidayList.appendChild(li);
+          }
+        })
+     .catch(err => {
+          holidayList.innerHTML = "<li class='list-group-item'>sorry, couldnt load the holidays right now. try refreshing the page</li>";
+          console.log(err);
+        });
+}
