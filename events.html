@@ -32,15 +32,27 @@
   <!-- events page -->
    <main class="container my-4">
     <h1>Campus Events</h1>
+
+    <!-- filter events -->
+
+     <label for="eventFilter" class="form-label">Show:</label>
+     <select id="eventFilter" class="form-select mb-3">
+      <option value="all">All events</option>
+      <option value="sports">Sports</option>
+      <option value="clubs">Clubs</option>
+      <option value="social">Social</option>
+     </select>
+
     <!-- fake events for now -->
-     <ul class="list-group">
 
-        <li class="list-group-item">Basketball game - Friday 7pm</li>
-        <li class="list-group-item">Club fair - Monday 11am</li>
-        <li class="list-group-item">Movie night - Saturday 8pm</li>
-
-     </ul>
-
+    <ul id="eventList" class="list-group">
+      <li class="list-group-item" data-category="sports">Basketball game - Friday 7pm</li>
+      <li class="list-group-item" data-category="clubs">Club fair - Monday 11am</li>
+      <li class="list-group-item" data-category="social">Movie night - Saturday 8pm</li>
+      <li class="list-group-item" data-category="sports">Volleyball game - Wednesday 6pm</li>
+      <li class="list-group-item" data-category="clubs">Student government meeting - Tuesday 5pm</li>
+      <li class="list-group-item" data-category="social">Trivia night - Thursday 9pm</li>
+    </ul>
      
     
      <!-- holidays from api -->
@@ -51,7 +63,7 @@
       <ul id="holidays" class="list-group">
         <li class="list-group-item">loading holidays...</li>
       </ul>
-      
+
     </section>
    </main>
 

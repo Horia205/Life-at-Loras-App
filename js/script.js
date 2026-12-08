@@ -118,3 +118,28 @@ function getHolidays() {
           console.log(err);
         });
 }
+
+
+
+
+
+// event filter dropdown (only events page)
+let filter = document.getElementById("eventFilter");
+
+if (filter) {
+   filter.addEventListener("change", filterEvents);
+}
+
+// hides the events that dont match the category that was picked
+function filterEvents() {
+  let picked = filter.value;
+  let events = document.querySelectorAll("#eventList li");
+
+  events.forEach(item => {
+     if (picked == "all" || item.dataset.category == picked) {
+        item.style.display = "";
+     } else {
+        item.style.display = "none";
+     }
+  });
+}
