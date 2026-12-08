@@ -15,7 +15,7 @@ function getWeather() {
   weatherText.textContent = "loading weather...";
   btn.disabled = true;
   
-  let url = "https://api.open-meteo.com/v1/forecast?latitude=42.50&longitude=-90.66&current=temperature_2m&temperature_unit=fahrenheit";
+  let url = "https://api.open-meteo.com/v1/forecast?latitude=42.50&longitude=-90.66&current=temperature_2m,wind_speed_10m,weather_code&temperature_unit=fahrenheit&wind_speed_unit=mph";
   
   
   fetch(url)
@@ -29,7 +29,10 @@ function getWeather() {
         })
      .then(data => {
 
-          weatherText.textContent = data.current.temperature_2m + "°F right now";
+          let temp = data.current.temperature_2m;
+          let wind = data.current.wind_speed_10m;
+          let sky = getSky(data.current.weather_code);
+          weatherText.textContent = temp + "°F right now, " + sky + ", wind " + wind + " mph";
           btn.disabled = false;
 
         })
@@ -40,4 +43,31 @@ function getWeather() {
           btn.disabled = false;
           console.log(err);
         });
+}
+
+
+
+
+// turns the weather code from the api into words
+// the codes are from the open-meteo docs
+function getSky(code) {
+  if (code == 0) {
+    return "clear sky";
+  } else if (code <= 3) {
+    return "partly cloudy";
+  } else if (code == 45 || code == 48) {
+    return "foggy";
+  } else if (code >= 51 && code <= 67) {
+    return "rainy";
+  } else if (code >= 71 && code <= 77) {
+    return "snowing";
+  } else if (code >= 80 && code <= 82) {
+    return "rain showers";
+  } else if (code == 85 || code == 86) {
+    return "snow showers";
+  } else if (code >= 95) {
+    return "thunderstorms";
+  } else {
+    return "not sure";
+  }
 }
