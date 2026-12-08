@@ -143,3 +143,31 @@ function filterEvents() {
      }
   });
 }
+
+
+
+
+// dining hall open or closed (only dining page)
+let diningStatus = document.getElementById("diningStatus");
+
+if (diningStatus) {
+   checkDining();
+   // check again every minute so it stays right
+   setInterval(checkDining, 60000);
+}
+
+// looks at the time right now and says which meal is open
+// hours are the same as the table on the dining page
+function checkDining() {
+  let hour = new Date().getHours();
+
+  if (hour >= 7 && hour < 10) {
+     diningStatus.textContent = "Open now: Breakfast (until 10am)";
+  } else if (hour >= 11 && hour < 14) {
+     diningStatus.textContent = "Open now: Lunch (until 2pm)";
+  } else if (hour >= 17 && hour < 20) {
+     diningStatus.textContent = "Open now: Dinner (until 8pm)";
+  } else {
+     diningStatus.textContent = "Closed right now, check the hours below";
+  }
+}
