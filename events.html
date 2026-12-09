@@ -11,23 +11,23 @@
 </head>
 <body>
   <!-- navbar -->
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+  <nav class="navbar navbar-expand-lg navbar-dark">
     <div class="container">
-      <a class="nav-link active" aria-current="page" href="events.html">Events</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="menu">
+      <a class="navbar-brand" href="index.html">Life at Loras</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="nav">
         <ul class="navbar-nav ms-auto">
 
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="events.html">Events</a></li>
           <li class="nav-item"><a class="nav-link" href="dining.html">Dining</a></li>
-          
+
         </ul>
       </div>
     </div>
-   </nav>
+  </nav>
   
   <!-- events page -->
    <main class="container my-4">
@@ -45,7 +45,7 @@
 
     <!-- fake events for now -->
 
-    <ul id="holidays" class="list-group" aria-live="polite">
+    <ul id="eventList" class="list-group">
       <li class="list-group-item" data-category="sports">Basketball game - Friday 7pm</li>
       <li class="list-group-item" data-category="clubs">Club fair - Monday 11am</li>
       <li class="list-group-item" data-category="social">Movie night - Saturday 8pm</li>
@@ -60,8 +60,8 @@
       <h2>Upcoming Holidays</h2>
       <p>good to know for planning trips home or days off</p>
 
-      <ul id="holidays" class="list-group">
-        <li class="list-group-item">loading holidays...</li>
+      <ul id="holidays" class="list-group" aria-live="polite">
+       <li class="list-group-item">loading holidays...</li>
       </ul>
 
     </section>
