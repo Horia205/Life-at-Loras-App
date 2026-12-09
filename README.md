@@ -1,40 +1,44 @@
-# Life at Loras
+NAME: Life at Loras
 
-Life at Loras is a campus life web app I made for my Web Development final project (Campus Life Super App). The idea is to have the things students check every day in one place: what events are going on, when the dining hall is open, and what the weather is like before walking to class.
+This is a campus life web app I made for my Web Development final project (Campus Life Super App). It’s all the things a student would want to check on a daily basis…what’s going on, what time is the dining hall open and what is the weather like before heading to class?
 
 Live site: https://horia205.github.io/Life-at-Loras-App/
 
-## Purpose
+WHAT IT DOES
 
-As a student at Loras I usually have to check a few different places to find events, dining hours and the weather. This app puts them together in one simple website that works on a laptop or a phone.
+As a student at Loras I had to go to a couple of different places to find out about events, the dining hours and the weather. So I made an app that puts it all in one simple site (works on both a laptop and a phone).
 
-## Technologies used
+TECH USED
 
-- HTML5 (semantic tags like nav, main, section and footer)
-- CSS3 (my own style.css with media queries, in Loras purple and gold)
-- Bootstrap 5.3 (navbar, cards, list groups, table, dropdown select)
-- JavaScript (fetch, event listeners, setInterval)
-- Open-Meteo API for the weather in Dubuque (free, no key needed)
-- Nager.Date API for upcoming US holidays (free, no key needed)
-- GitHub Pages for hosting
+- HTML5 (nav, main, section, footer etc.)
+- CSS3 (my own style.css and media queries – in Loras’ colors purple and gold)
+- Bootstrap 5.3 (navbar, card, list group, table, dropdown select)
+- JavaScript (fetch, event listener, setInterval)
+- Open-Meteo API (for the weather in Dubuque – free and doesn’t need a key)
+- Nager.Date API (for the US holidays – free and doesn’t need a key)
+- Github pages
 
-## Features
+FEATURES
 
-- **Home page**: links to the other pages and a "Get Weather" button. When you click it, it shows "loading weather..." and then the temperature, sky and wind in Dubuque. If the API doesn't work it shows an error message.
-- **Events page**: list of campus events. You can use the dropdown to only see sports, clubs or social events. Under that there's a list of the next US holidays that comes from an API.
-- **Dining page**: table with the dining hall hours. At the top it tells you if the dining hall is open right now and which meal it is. It checks again every minute.
-- Works on desktop, tablet and phone (the navbar turns into a menu button on small screens).
-- Accessibility: headings in order, labels on the dropdown, table caption, aria-live so screen readers hear the weather update, and good color contrast.
+- **Home** page has links to the other pages and a 'Get Weather' button. Once clicked it says 'Loading weather...' and then shows the temperature, sky and wind for dubuque. If the api doesn’t work, it will show an error message.
 
-## How to use
+- **Events** page is a list of all the campus events. You can choose to see only sports, clubs or social events via the drop down. Below that is a list of the next US holidays (from an API).
 
-1. Open the live site link above (or open index.html).
-2. Use the navbar to go between Home, Events and Dining.
-3. On Home, click "Get Weather".
-4. On Events, pick a category from the dropdown.
-5. On Dining, look at the top to see if it's open.
+- **Dining** page has a table showing the times for the dining halls. At the top it tells you if the hall is open and what time it is. It checks this every minute.
 
-## Setup
+- Works on desktop, tablets and phones (navbar changes to a menu button on smaller screens).
+
+- Accessible: headings in order, label on the dropdown, table caption, aria-live so the weather update is heard by the screen reader and good colour contrast.
+
+HOW TO USE
+
+1. Go to the live site link above (or open index.html)
+2. Use the nav bar to move between Home, Events and Dining
+3. On the home page click on 'Get Weather’
+4. On the Events page
+5. On Dining, look at the top to see if it's open
+
+SETUP
 
 1. Clone the repo:
    ```
@@ -45,7 +49,7 @@ As a student at Loras I usually have to check a few different places to find eve
 
 You don't need to install anything or use API keys. You do need internet for Bootstrap and the APIs.
 
-## Deployment
+DEPLOYMENT
 
 The site is deployed with GitHub Pages:
 
@@ -54,7 +58,7 @@ The site is deployed with GitHub Pages:
 3. Under Source pick "Deploy from a branch", then branch main and folder / (root).
 4. Save and wait a minute. The site will be at https://horia205.github.io/Life-at-Loras-App/
 
-## File structure
+FILE STRUCTURE
 ```
 index.html      home page + weather
 events.html     events list, filter, holidays
@@ -63,15 +67,16 @@ css/style.css   my styles and media queries
 js/script.js    all the javascript
 ```
 
-## Feedback I used
+FEEDBACK I USED
 
 - Peer code review: added a loading message for the weather and better error messages.
 - Instructor MVP feedback: improved the API part (more weather info and a second API), added more functionality (filter, open now) and made the responsive design better with media queries.
 
-## Future improvements
+FUTURE IMPROVEMENTS
 
 - Get real events from the Loras calendar instead of typing them in
 - Real dining menu for each day
 - Campus map with study spots
 - Dark mode button
 - Save favorite events with localStorage
+
