@@ -20,3 +20,39 @@ h1 {
 .card:hover {
     box-shadow: 0 0 10px #aaa;
 }
+
+
+
+/* event filter not too wide on big screens */
+#eventFilter {
+    max-width: 250px;
+}
+
+/*tablets*/
+@media (max-width: 992px) {
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+/*phones*/
+@media (max-width: 576px) {
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    /* buttons full width so they are easier to tap */
+    .btn {
+        width: 100%;
+    }
+
+    /* filter full width on phone */
+    #eventFilter {
+        max-width: 100%;
+    }
+
+    /* smaller table text so it fits */
+    .table {
+        font-size: 0.9rem;
+    }
+}
