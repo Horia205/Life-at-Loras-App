@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Life at Loras</title>
+  <title>Life at Loras - Events</title>
   <!-- bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <!-- my css -->
@@ -11,9 +11,9 @@
 </head>
 <body>
   <!-- navbar -->
-   <nav class="navbar navbar-expand-lg navbar-dark">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
     <div class="container">
-      <a class="navbar-brand" href="index.html">Life at Loras</a>
+      <a class="nav-link active" aria-current="page" href="events.html">Events</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="menu">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -45,7 +45,7 @@
 
     <!-- fake events for now -->
 
-    <ul id="eventList" class="list-group">
+    <ul id="holidays" class="list-group" aria-live="polite">
       <li class="list-group-item" data-category="sports">Basketball game - Friday 7pm</li>
       <li class="list-group-item" data-category="clubs">Club fair - Monday 11am</li>
       <li class="list-group-item" data-category="social">Movie night - Saturday 8pm</li>
@@ -67,7 +67,10 @@
     </section>
    </main>
 
-   
+  <!-- footer -->
+  <footer class="text-center py-3 mt-4">
+    <p class="mb-0">Life at Loras - Web Development final project by Horia</p>
+  </footer>   
 
   <!-- bootstrap js -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
